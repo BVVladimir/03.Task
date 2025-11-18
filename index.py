@@ -7,5 +7,5 @@ import math
 n_pupils = int(input())
 k_apples = int(input())
 Sum = k_apples/n_pupils
-print(math.trunc(Sum))
+print(math.trunc(Sum)) #math.trunc возвращает целое без остатка
 print(k_apples - n_pupils * math.trunc(Sum))
